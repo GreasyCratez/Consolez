@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "consolez",
+  "kind": "effect",
+  "style": "pitch-vocal",
+  "family": "Mod",
+  "tags": ["organ", "tonewheel", "shimmer", "rotary", "polyphonic", "circuit-bent", "pedal-style"],
+  "clap": ["audio-effect", "pitch-shifter", "reverb", "stereo"],
+  "vst3": "Fx|Pitch Shift|Modulation"
+}

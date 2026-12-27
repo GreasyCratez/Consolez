@@ -1,0 +1,46 @@
+{
+  "name": "Consolez",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Cnsl",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "CONSOLEZ",
+  "knobs": [
+    {
+      "parameter": 5,
+      "label": "Voice"
+    },
+    {
+      "parameter": 2,
+      "label": "Organ"
+    },
+    {
+      "parameter": 1,
+      "label": "Dry"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 3,
+      "label": "Mod"
+    },
+    {
+      "parameter": 4,
+      "label": "Click"
+    },
+    {
+      "parameter": 8,
+      "label": "Drive"
+    }
+  ],
+  "file32": "VST/consolez-arm32.so",
+  "file64": "VST/consolez-arm64.so",
+  "description": "Polyphonic vintage console organ and classic keyboard effect for standalone MPCs: nine voices spanning Tone Wheel, Prog rotary rock, Compact combo organ, ambient Shimmer, overdriven Heavy Rock, Tape Flutes, resonant Deep Swell, Soul Perc and Space Reed. Dry and Organ mix, voice-adaptive Mod and Click controls, bypass, plus Tone, Drive, Space, Attack, Sustain, Spread and a BENT circuit-bending page.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}
